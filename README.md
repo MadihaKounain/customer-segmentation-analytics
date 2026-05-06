@@ -127,14 +127,3 @@ The script will:
 
 ---
 
-## Resume Bullet Points (copy-paste ready)
-
-- Built end-to-end customer segmentation pipeline using RFM analysis on 99K+ orders, identifying 8 behavioral segments with a "Cannot Lose Them" cohort representing BRL 382K in recoverable revenue
-- Diagnosed a 21% AOV decline (BRL 185 → BRL 147) through category-mix analysis and cohort tracking, attributing the drop to electronics seller churn — findings informed a seller retention incentive program
-- Developed cohort retention matrix revealing 3.1% repeat purchase rate (vs. 15% benchmark), driving adoption of a post-purchase email re-engagement strategy projected to lift retention by 5–8pp
-- Automated geographic revenue attribution across 26 Brazilian states, identifying MG and RS as high-AOV expansion markets; supported a Q1 2019 regional marketing budget reallocation of BRL 480K
-
----
-
-## Author
-**[Your Name]** | [LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
